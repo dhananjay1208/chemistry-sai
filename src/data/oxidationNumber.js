@@ -3,90 +3,105 @@
 
 export const mcqs = [
   {
+    revision: {"id": "oxidationNumber.mcqs.01", "missClues": ["charge-sum", "charge-sum", null, "charge-sum"]},
     q: 'What is the oxidation number of S in H<sub>2</sub>SO<sub>4</sub>?',
     options: ['+2', '+4', '+6', '–2'],
     answer: 2,
     explain: '2(+1) + S + 4(–2) = 0 ⇒ S = +6. Sulphur is at its highest oxidation state here.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.02", "missClues": ["charge-sum", null, "charge-sum", "charge-sum"]},
     q: 'Oxidation number of Cr in K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> is:',
     options: ['+3', '+6', '+7', '+2'],
     answer: 1,
     explain: '2(+1) + 2(Cr) + 7(–2) = 0 ⇒ 2Cr = 12 ⇒ Cr = +6.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.03", "missClues": ["charge-sum", "charge-sum", "charge-sum", null]},
     q: 'The oxidation number of Mn in KMnO<sub>4</sub> is:',
     options: ['+2', '+4', '+6', '+7'],
     answer: 3,
     explain: '+1 + Mn + 4(–2) = 0 ⇒ Mn = +7. Highest O.S. of Mn.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.04", "missClues": ["oxygen-rule", null, null, null]},
     q: 'In H<sub>2</sub>O<sub>2</sub>, oxygen has oxidation number:',
     options: ['–2', '–1', '0', '+1'],
     answer: 1,
     explain: 'Peroxide linkage (O–O). Each O is –1. This is an exception to the –2 rule.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.05", "missClues": [null, "oxygen-rule", null, null]},
     q: 'Oxidation number of O in OF<sub>2</sub> is:',
     options: ['+2', '–2', '+1', '–1'],
     answer: 0,
     explain: 'F is more electronegative than O, so O is positive here. O + 2(–1) = 0 ⇒ O = +2.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.06", "missClues": ["charge-sum", null, null, null]},
     q: 'The oxidation number of carbon in CH<sub>4</sub> is:',
     options: ['+4', '–4', '0', '+2'],
     answer: 1,
     explain: 'C + 4(+1) = 0 ⇒ C = –4. (H is +1 when bonded to non-metals.)'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.07", "missClues": [null, "charge-sum", "charge-sum", null]},
     q: 'Oxidation number of N in NH<sub>4</sub>NO<sub>3</sub> average is:',
     options: ['+1', '–3', '+5', '0 (average)'],
     answer: 0,
     explain: 'NH<sub>4</sub><sup>+</sup>: N = –3.  NO<sub>3</sub><sup>–</sup>: N = +5. Average = (–3 + +5)/2 = +1.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.08", "missClues": [null, "charge-sum", null, "charge-sum"]},
     q: 'Oxidation number of S in Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> (thiosulphate, average) is:',
     options: ['+2', '+4', '+6', '–2'],
     answer: 0,
     explain: '2(+1) + 2S + 3(–2) = 0 ⇒ 2S = 4 ⇒ average S = +2. (Structurally one S is +5, one is –1.)'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.09", "missClues": ["charge-sum", "charge-sum", null, null]},
     q: 'In Fe<sub>3</sub>O<sub>4</sub>, the average oxidation number of Fe is:',
     options: ['+2', '+3', '+8/3', '+4'],
     answer: 2,
     explain: '3 Fe + 4(–2) = 0 ⇒ Fe = +8/3. Actually it is FeO·Fe<sub>2</sub>O<sub>3</sub> (one +2, two +3).'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.10", "missClues": ["charge-sum", null, null, null]},
     q: 'The oxidation number of Xe in XeOF<sub>4</sub> is:',
     options: ['+4', '+6', '+8', '+2'],
     answer: 1,
     explain: 'Xe + (–2) + 4(–1) = 0 ⇒ Xe = +6.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.11", "missClues": [null, "charge-sum", "charge-sum", "charge-sum"]},
     q: 'Oxidation number of P in H<sub>3</sub>PO<sub>2</sub> (hypophosphorous acid) is:',
     options: ['+1', '+3', '+5', '–3'],
     answer: 0,
     explain: '3(+1) + P + 2(–2) = 0 ⇒ P = +1. H<sub>3</sub>PO<sub>2</sub> has two P–H bonds.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.12", "missClues": ["oxygen-rule", null, null, null]},
     q: 'In CrO<sub>5</sub> (chromium peroxide), the oxidation number of Cr is:',
     options: ['+10', '+6', '+5', '+4'],
     answer: 1,
     explain: 'CrO<sub>5</sub> has four peroxide O (each –1) and one =O (–2). Cr + 4(–1) + (–2) = 0 ⇒ Cr = +6.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.13", "missClues": ["charge-sum", "charge-sum", "charge-sum", null]},
     q: 'Oxidation number of Cl in HClO<sub>4</sub> is:',
     options: ['+1', '+3', '+5', '+7'],
     answer: 3,
     explain: '+1 + Cl + 4(–2) = 0 ⇒ Cl = +7 (highest O.S. of Cl).'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.14", "missClues": ["charge-sum", null, "charge-sum", "charge-sum"]},
     q: 'Which species has the highest oxidation number of Mn?',
     options: ['MnO<sub>2</sub>', 'KMnO<sub>4</sub>', 'MnSO<sub>4</sub>', 'Mn<sub>2</sub>O<sub>3</sub>'],
     answer: 1,
     explain: 'KMnO<sub>4</sub>: Mn = +7; MnO<sub>2</sub>: +4; Mn<sub>2</sub>O<sub>3</sub>: +3; MnSO<sub>4</sub>: +2.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.15", "missClues": ["oxygen-rule", null, null, null]},
     q: 'In NaH, the oxidation number of H is:',
     options: ['+1', '–1', '0', '+2'],
     answer: 1,
@@ -99,12 +114,14 @@ export const mcqs = [
     explain: 'Think of (CH₃)₂S first: S bonded to 2 C is like S in H₂S, so S = –2. The extra S=O bond oxidises S by +2. Net = –2 + 2 = <b>0</b>.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.17", "missClues": [null, null, null, "oxygen-rule"]},
     q: '<b>[Paper]</b> The oxidation number of S in H<sub>2</sub>S<sub>2</sub>O<sub>8</sub> (peroxydisulphuric acid) is:',
     options: ['+2', '+4', '+6', '+7'],
     answer: 2,
     explain: 'It contains a peroxide (O–O) linkage. With 2 peroxide O (–1 each) and 6 normal O (–2): 2(+1) + 2S + 6(–2) + 2(–1) = 0 ⇒ S = <b>+6</b> (the +7 answer is the trap that ignores the peroxide bond).'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.18", "missClues": [null, null, "oxygen-rule", null]},
     q: '<b>[Paper]</b> The oxidation number of S in K<sub>2</sub>S<sub>2</sub>O<sub>8</sub> (peroxydisulphate) is:',
     options: ['+2', '+4', '+7', '+6'],
     answer: 3,
@@ -117,6 +134,7 @@ export const mcqs = [
     explain: 'Ni(CN)₄: Ni = +4. Ni(CO)₄: CO is neutral ⇒ Ni = <b>0</b> (least). Fe₂O₃: Fe = +3. SF₆: S = +6.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.20", "missClues": [null, "charge-sum", "charge-sum", "charge-sum"]},
     q: '<b>[Paper]</b> The oxidation states of S in SO<sub>3</sub><sup>2−</sup>, S<sub>2</sub>O<sub>4</sub><sup>2−</sup> and S<sub>2</sub>O<sub>6</sub><sup>2−</sup> follow the order:',
     options: ['S<sub>2</sub>O<sub>4</sub><sup>2−</sup> &lt; SO<sub>3</sub><sup>2−</sup> &lt; S<sub>2</sub>O<sub>6</sub><sup>2−</sup>', 'SO<sub>3</sub><sup>2−</sup> &lt; S<sub>2</sub>O<sub>4</sub><sup>2−</sup> &lt; S<sub>2</sub>O<sub>6</sub><sup>2−</sup>', 'S<sub>2</sub>O<sub>4</sub><sup>2−</sup> &lt; S<sub>2</sub>O<sub>6</sub><sup>2−</sup> &lt; SO<sub>3</sub><sup>2−</sup>', 'S<sub>2</sub>O<sub>6</sub><sup>2−</sup> &lt; S<sub>2</sub>O<sub>4</sub><sup>2−</sup> &lt; SO<sub>3</sub><sup>2−</sup>'],
     answer: 0,
@@ -129,6 +147,7 @@ export const mcqs = [
     explain: 'S₈ = 0; S₂O₃²⁻ = +2; S₄O₆²⁻ = +2.5; S₂O₈²⁻ = +6. So 0 &lt; +2 &lt; +2.5 &lt; +6.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.22", "missClues": [null, "charge-sum", "charge-sum", "charge-sum"]},
     q: '<b>[Paper]</b> When K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> is converted to K<sub>2</sub>CrO<sub>4</sub>, the change in the oxidation state of chromium is:',
     options: ['0', '6', '4', '3'],
     answer: 0,
@@ -141,6 +160,7 @@ export const mcqs = [
     explain: 'N–N bonds are split equally (0). The N bonded to H gets –1; the other two N are 0. Sum = –1, which balances H(+1). So <b>0, 0, –1</b>.'
   },
   {
+    revision: {"id": "oxidationNumber.mcqs.24", "missClues": [null, "charge-sum", "charge-sum", null]},
     q: '<b>[Paper]</b> In CH<sub>2</sub>=CCl<sub>2</sub>, the oxidation numbers of the two carbon atoms (CH<sub>2</sub> carbon, CCl<sub>2</sub> carbon) are:',
     options: ['–2, +2', '–2, –2', '+2, +2', '+2, –4'],
     answer: 0,
@@ -150,18 +170,21 @@ export const mcqs = [
 
 export const pyqs = [
   {
+    revision: {"id": "oxidationNumber.pyqs.01", "missClues": [null, "charge-sum", "charge-sum", "charge-sum"]},
     q: '<b>[NEET 2019]</b> The oxidation states of Cr in CrO<sub>3</sub>, Cr<sub>2</sub>O<sub>3</sub> and Na<sub>2</sub>CrO<sub>4</sub> are respectively:',
     options: ['+6, +3, +6', '+4, +6, +2', '+6, +4, +5', '+3, +6, +5'],
     answer: 0,
     explain: 'CrO<sub>3</sub>: Cr = +6. Cr<sub>2</sub>O<sub>3</sub>: Cr = +3. Na<sub>2</sub>CrO<sub>4</sub>: Cr = +6.'
   },
   {
+    revision: {"id": "oxidationNumber.pyqs.02", "missClues": ["charge-sum", "charge-sum", null, "charge-sum"]},
     q: '<b>[NEET 2018]</b> The oxidation number of phosphorus in Ba(H<sub>2</sub>PO<sub>2</sub>)<sub>2</sub> is:',
     options: ['+3', '+2', '+1', '–1'],
     answer: 2,
     explain: 'Hypophosphite anion H<sub>2</sub>PO<sub>2</sub><sup>–</sup>: 2(+1) + P + 2(–2) = –1 ⇒ P = +1.'
   },
   {
+    revision: {"id": "oxidationNumber.pyqs.03", "missClues": [null, "charge-sum", "charge-sum", null]},
     q: '<b>[NEET 2017]</b> The oxidation state of sulphur in S<sub>8</sub>, S<sub>2</sub>F<sub>2</sub> and H<sub>2</sub>S respectively are:',
     options: ['0, +1 and –2', '+2, +1 and –2', '0, +1 and +2', '–2, +1 and –2'],
     answer: 0,
@@ -174,24 +197,28 @@ export const pyqs = [
     explain: 'In MnO<sub>4</sub><sup>–</sup>, Mn = +7 (max for Mn). In CrO<sub>2</sub>Cl<sub>2</sub>, Cr = +6 (max for Cr).'
   },
   {
+    revision: {"id": "oxidationNumber.pyqs.05", "missClues": ["charge-sum", null, null, null]},
     q: '<b>[AIPMT 2015]</b> The oxidation number of Cr in [Cr(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>]<sup>+</sup> is:',
     options: ['+1', '+2', '+3', '+4'],
     answer: 2,
     explain: 'NH<sub>3</sub> is neutral (0). Each Cl is –1. Cr + 0 + 2(–1) = +1 ⇒ Cr = +3.'
   },
   {
+    revision: {"id": "oxidationNumber.pyqs.06", "missClues": [null, "charge-sum", "charge-sum", null]},
     q: '<b>[NEET 2021]</b> The oxidation state of iodine in H<sub>4</sub>IO<sub>6</sub><sup>–</sup> is:',
     options: ['+7', '+1', '–1', '+5'],
     answer: 0,
     explain: '4(+1) + I + 6(–2) = –1 ⇒ I = +7.'
   },
   {
+    revision: {"id": "oxidationNumber.pyqs.07", "missClues": ["charge-sum", null, "charge-sum", null]},
     q: '<b>[NEET 2014]</b> The average oxidation number of S in Na<sub>2</sub>S<sub>4</sub>O<sub>6</sub> (tetrathionate) is:',
     options: ['+2', '+2.5', '+3', '+6'],
     answer: 1,
     explain: '2(+1) + 4S + 6(–2) = 0 ⇒ 4S = 10 ⇒ S = +2.5 (average).'
   },
   {
+    revision: {"id": "oxidationNumber.pyqs.08", "missClues": ["charge-sum", "charge-sum", "charge-sum", null]},
     q: '<b>[AIPMT 2012]</b> In which of the following compounds, nitrogen exhibits highest oxidation state?',
     options: ['NH<sub>3</sub>', 'NH<sub>2</sub>OH', 'N<sub>3</sub>H', 'HNO<sub>3</sub>'],
     answer: 3,

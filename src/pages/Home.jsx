@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
+import { useEffect, useRef } from 'react'
+import { chemistryRevision } from '../utils/chemistryRevision.js'
 import { motion } from 'framer-motion'
 import { Sparkles, Atom, ArrowRight, Trophy, BookOpen, Zap } from 'lucide-react'
 
@@ -10,6 +12,16 @@ const features = [
 ]
 
 export default function Home() {
+  const revisionPanel = useRef(null)
+  const [params] = useSearchParams()
+  useEffect(() => {
+    chemistryRevision.mount(revisionPanel.current)
+    if (params.get('practice') === 'clues') {
+      revisionPanel.current.scrollIntoView({ block: 'start' })
+      revisionPanel.current.querySelector('[data-cr="start"]:not(:disabled)')?.focus({ preventScroll: true })
+    }
+  }, [params])
+
   return (
     <div>
       <section className="relative overflow-hidden rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-brand-600 via-violet-600 to-pink-500 text-white shadow-soft">
@@ -32,6 +44,8 @@ export default function Home() {
           </div>
         </motion.div>
       </section>
+
+      <div ref={revisionPanel} className="scroll-mt-20" />
 
       <section className="mt-10">
         <h2 className="text-2xl font-extrabold text-slate-900 mb-4">Why this works</h2>

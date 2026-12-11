@@ -2,6 +2,7 @@
 
 export const mcqs = [
   {
+    revision: {"id": "bufferSolutions.mcqs.01", "missClues": ["buffer-pair", "buffer-pair", null, "buffer-pair"]},
     q: 'A buffer solution:',
     options: [
       'Is a pure acid',
@@ -13,6 +14,7 @@ export const mcqs = [
     explain: 'Buffers = weak acid + its salt (or weak base + its salt). They resist pH change on small additions of H<sup>+</sup> or OH<sup>–</sup>.'
   },
   {
+    revision: {"id": "bufferSolutions.mcqs.02", "missClues": [null, null, "buffer-pair", "buffer-pair"]},
     q: 'An acidic buffer is formed by:',
     options: [
       'Weak acid + strong base',
@@ -24,6 +26,7 @@ export const mcqs = [
     explain: 'Acidic buffer example: CH<sub>3</sub>COOH + CH<sub>3</sub>COONa.'
   },
   {
+    revision: {"id": "bufferSolutions.mcqs.03", "missClues": ["buffer-pair", null, "buffer-pair", "buffer-pair"]},
     q: 'A basic buffer is made by:',
     options: [
       'NaOH + NaCl',
@@ -35,6 +38,7 @@ export const mcqs = [
     explain: 'Basic buffer = weak base + salt of strong acid. Classic: NH<sub>4</sub>OH + NH<sub>4</sub>Cl.'
   },
   {
+    revision: {"id": "acid-buffer-equation", "missClues": [null, "buffer-ratio", null, null]},
     q: 'The Henderson–Hasselbalch equation for an acidic buffer is:',
     options: [
       'pH = pK<sub>a</sub> + log([salt]/[acid])',
@@ -46,6 +50,7 @@ export const mcqs = [
     explain: 'pH = pK<sub>a</sub> + log([A<sup>–</sup>]/[HA]) = pK<sub>a</sub> + log([salt]/[acid]).'
   },
   {
+    revision: {"id": "bufferSolutions.mcqs.05", "missClues": [null, "buffer-ratio", "buffer-ratio", null]},
     q: 'For a basic buffer:',
     options: [
       'pOH = pK<sub>b</sub> + log([salt]/[base])',
@@ -57,12 +62,14 @@ export const mcqs = [
     explain: 'pOH = pK<sub>b</sub> + log([salt]/[base]), then pH = 14 – pOH.'
   },
   {
+    revision: {"id": "bufferSolutions.mcqs.06", "missClues": ["buffer-ratio", null, "buffer-ratio", "buffer-ratio"]},
     q: 'At maximum buffer capacity, the ratio [salt]/[acid] equals:',
     options: ['0', '1', '10', '100'],
     answer: 1,
     explain: 'Maximum buffering capacity when [salt] = [acid], i.e., pH = pK<sub>a</sub>.'
   },
   {
+    revision: {"id": "bufferSolutions.mcqs.07", "missClues": ["buffer-pair", null, "buffer-pair", "buffer-pair"]},
     q: 'A buffer of pH 4.74 can be made by mixing equal moles of:',
     options: [
       'HCl + NaCl',
@@ -85,6 +92,7 @@ export const mcqs = [
     explain: 'Blood buffer: carbonic acid / bicarbonate (H<sub>2</sub>CO<sub>3</sub>/HCO<sub>3</sub><sup>–</sup>). pK<sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>) ≈ 6.1.'
   },
   {
+    revision: {"id": "bufferSolutions.mcqs.09", "missClues": ["buffer-ratio", "buffer-ratio", null, null]},
     q: 'A buffer resists change in pH best when:',
     options: [
       '[salt] >> [acid]',
@@ -96,12 +104,14 @@ export const mcqs = [
     explain: 'Buffer capacity peaks when equal concentrations of conjugate pair → changes in either direction absorbed equally.'
   },
   {
+    revision: {"id": "bufferSolutions.mcqs.10", "missClues": ["buffer-ratio", null, "buffer-ratio", null]},
     q: 'If an acidic buffer contains 0.1 mol acid and 0.1 mol salt in 1 L (pK<sub>a</sub> = 5), its pH is:',
     options: ['4', '5', '6', '7'],
     answer: 1,
     explain: 'pH = pK<sub>a</sub> + log(0.1/0.1) = 5 + 0 = 5.'
   },
   {
+    revision: {"id": "bufferSolutions.mcqs.11", "missClues": ["buffer-pair", null, null, "buffer-pair"]},
     q: 'Addition of a few drops of HCl to a buffer causes pH to:',
     options: [
       'Drop sharply',
@@ -113,12 +123,14 @@ export const mcqs = [
     explain: 'H<sup>+</sup> is absorbed by the conjugate base (salt). pH changes slightly, not sharply — essence of buffering.'
   },
   {
+    revision: {"id": "bufferSolutions.mcqs.12", "missClues": ["buffer-ratio", "buffer-ratio", null, null]},
     q: 'For an acidic buffer of 0.2 M CH<sub>3</sub>COOH and 0.1 M CH<sub>3</sub>COONa (pK<sub>a</sub> = 4.74), pH is:',
     options: ['4.74', '5.04', '4.44', '3.04'],
     answer: 2,
     explain: 'pH = 4.74 + log(0.1/0.2) = 4.74 + log(0.5) = 4.74 – 0.30 = 4.44.'
   },
   {
+    revision: {"id": "bufferSolutions.mcqs.13", "missClues": ["buffer-pair", "buffer-pair", null, "buffer-pair"]},
     q: 'Which of the following pairs does NOT form a buffer?',
     options: [
       'CH<sub>3</sub>COOH + CH<sub>3</sub>COONa',
@@ -136,6 +148,7 @@ export const mcqs = [
     explain: 'Buffer capacity β = dn/d(pH). Usually quoted per 1 pH unit change in 1 L.'
   },
   {
+    revision: {"id": "bufferSolutions.mcqs.15", "missClues": ["buffer-ratio", null, "buffer-ratio", "buffer-ratio"]},
     q: 'On diluting a buffer solution:',
     options: [
       'pH changes drastically',
@@ -161,6 +174,7 @@ export const pyqs = [
     explain: 'pOH = pK<sub>b</sub> + log(1) = 4.74 → pH = 14 – 4.74 = 9.26. Also equals 14 – pK<sub>b</sub>. All true.'
   },
   {
+    revision: {"id": "acid-buffer-equation", "missClues": ["buffer-ratio", null, null, null]},
     q: '<b>[NEET 2022]</b> The Henderson equation for pH of a buffer solution of weak acid HA and its salt NaA is:',
     options: [
       'pH = pK<sub>a</sub> + log([HA]/[A<sup>–</sup>])',
@@ -172,6 +186,7 @@ export const pyqs = [
     explain: 'Henderson–Hasselbalch: pH = pK<sub>a</sub> + log([conjugate base]/[acid]).'
   },
   {
+    revision: {"id": "bufferSolutions.pyqs.03", "missClues": ["buffer-pair", null, "buffer-pair", null]},
     q: '<b>[NEET 2020]</b> Which of the following mixtures forms a buffer solution of pH ≈ 9?',
     options: [
       '100 mL 0.1 M HCl + 100 mL 0.1 M NaOH',
@@ -183,24 +198,28 @@ export const pyqs = [
     explain: 'NH<sub>4</sub>OH + NH<sub>4</sub>Cl in 1:1 → basic buffer at pH = pK<sub>a</sub>(NH<sub>4</sub><sup>+</sup>) = 14 – pK<sub>b</sub>(NH<sub>3</sub>) ≈ 9.26.'
   },
   {
+    revision: {"id": "bufferSolutions.pyqs.04", "missClues": [null, "buffer-ratio", null, "buffer-ratio"]},
     q: '<b>[NEET 2018]</b> The pH of a buffer is 4.44. If equal volumes of this buffer and water are mixed, the pH of resulting solution is:',
     options: ['4.44', 'Close to 7', 'Close to 4.44', '3.44'],
     answer: 2,
     explain: 'Buffer pH depends on [salt]/[acid] ratio — dilution does NOT change ratio → pH ≈ 4.44 (essentially unchanged).'
   },
   {
+    revision: {"id": "ammonia-buffer-equal", "missClues": ["buffer-ratio", null, null, null]},
     q: '<b>[NEET 2017]</b> A buffer solution contains 0.2 M NH<sub>4</sub>OH and 0.2 M NH<sub>4</sub>Cl. If K<sub>b</sub>(NH<sub>4</sub>OH) = 1.8 × 10<sup>–5</sup>, its pH is:',
     options: ['4.74', '9.26', '5.26', '7'],
     answer: 1,
     explain: 'Basic buffer: pOH = pK<sub>b</sub> + log([salt]/[base]) = 4.74 + 0 = 4.74 → pH = 9.26.'
   },
   {
+    revision: {"id": "bufferSolutions.pyqs.06", "missClues": ["buffer-ratio", "buffer-ratio", null, null]},
     q: '<b>[AIPMT 2015]</b> For the reaction: CH<sub>3</sub>COOH + NaOH → CH<sub>3</sub>COONa + H<sub>2</sub>O, 40 mL of 0.1 M NaOH is added to 50 mL of 0.1 M CH<sub>3</sub>COOH (pK<sub>a</sub> = 4.74). pH of resulting buffer is:',
     options: ['4.14', '4.74', '5.34', '6.00'],
     answer: 2,
     explain: 'mol CH<sub>3</sub>COOH initial = 5 mmol. NaOH added = 4 mmol → 4 mmol CH<sub>3</sub>COONa, 1 mmol CH<sub>3</sub>COOH left. pH = 4.74 + log(4/1) = 4.74 + 0.60 = 5.34.'
   },
   {
+    revision: {"id": "bufferSolutions.pyqs.07", "missClues": ["buffer-ratio", null, "buffer-ratio", "buffer-ratio"]},
     q: '<b>[NEET 2014]</b> The addition of which of the following will make pH of a buffer of pH 4.74 move closer to 5?',
     options: [
       'A little HCl',

@@ -5,6 +5,7 @@
 
 export const mcqs = [
   {
+    revision: {"id": "redoxStoichiometry.mcqs.01", "missClues": ["electron-balance", null, null, null]},
     q: 'In any redox reaction, at the point of complete reaction:',
     options: [
       'moles of oxidant = moles of reductant',
@@ -16,24 +17,28 @@ export const mcqs = [
     explain: 'Electrons lost = electrons gained, so <b>equivalents of oxidant = equivalents of reductant</b>. Equivalents = moles × n-factor. This single idea solves almost every redox-stoichiometry question.',
   },
   {
+    revision: {"id": "redoxStoichiometry.mcqs.02", "missClues": [null, "electron-balance", null, null]},
     q: 'The number of equivalents in a sample is:',
     options: ['moles × molar mass', 'moles ÷ n-factor', 'moles × n-factor', 'moles × Avogadro number'],
     answer: 2,
     explain: 'Equivalents = moles × n-factor (n-factor = electrons exchanged per formula unit in a redox change).',
   },
   {
+    revision: {"id": "redoxStoichiometry.mcqs.03", "missClues": ["electron-balance", null, "electron-balance", "electron-balance"]},
     q: 'KMnO<sub>4</sub> (n = 5 in acid) is used to oxidise FeSO<sub>4</sub> (n = 1). The mole ratio KMnO<sub>4</sub> : FeSO<sub>4</sub> is:',
     options: ['5 : 1', '1 : 5', '1 : 1', '2 : 5'],
     answer: 1,
     explain: 'mole(oxidant)/mole(reductant) = n(reductant)/n(oxidant) = 1/5. So 1 mol KMnO₄ reacts with 5 mol FeSO₄ ⇒ ratio 1 : 5.',
   },
   {
+    revision: {"id": "redoxStoichiometry.mcqs.04", "missClues": ["electron-balance", null, "electron-balance", null]},
     q: 'Normality (N) and molarity (M) of a solution are related by:',
     options: ['N = M', 'N = M × n-factor', 'N = M ÷ n-factor', 'N = M²'],
     answer: 1,
     explain: 'N = M × n-factor. So N/20 KMnO₄ (n = 5) is 1/100 M, but for equivalence calculations you use Normality directly.',
   },
   {
+    revision: {"id": "redoxStoichiometry.mcqs.05", "missClues": ["electron-balance", "electron-balance", null, "electron-balance"]},
     q: 'The number of moles of electrons gained when 1 mole of MnO<sub>4</sub><sup>−</sup> is reduced to Mn<sup>2+</sup> is:',
     options: ['1', '3', '5', '7'],
     answer: 2,
@@ -46,18 +51,21 @@ export const mcqs = [
     explain: 'Equivalents = N × V = (1/20) × (90/1000) = 0.0045 equivalents.',
   },
   {
+    revision: {"id": "redoxStoichiometry.mcqs.07", "missClues": ["electron-balance", null, "electron-balance", null]},
     q: 'Electrons transferred = moles × (ΔO.N. per atom) × (number of atoms changing). For 2 mol of Al going Al<sup>0</sup> → Al<sup>3+</sup>, electrons transferred =',
     options: ['3', '6', '2', '9'],
     answer: 1,
     explain: '2 mol × 3 (each Al loses 3 e⁻) × 1 atom = 6 moles of electrons.',
   },
   {
+    revision: {"id": "redoxStoichiometry.mcqs.08", "missClues": ["electron-balance", "electron-balance", null, "electron-balance"]},
     q: 'A reductant X<sup>2+</sup> is oxidised to X<sup>5+</sup>. Its n-factor is:',
     options: ['2', '5', '3', '7'],
     answer: 2,
     explain: 'n-factor = change in oxidation number = 5 − 2 = 3.',
   },
   {
+    revision: {"id": "redoxStoichiometry.mcqs.09", "missClues": [null, null, "electron-balance", null]},
     q: 'If 0.1 mole of an oxidant has n-factor 6, the number of equivalents is:',
     options: ['0.6', '0.06', '6', '1.6'],
     answer: 0,
@@ -84,6 +92,7 @@ export const pyqs = [
     explain: 'Equiv KMnO₄ = (1/20)(90/1000) = 0.0045 = equiv of C₂O₄²⁻. Moles C₂O₄²⁻ = 0.0045 / 2 = 0.00225. Mass = 0.00225 × 88 = 0.198 g. % = (0.198/0.3) × 100 = <b>66 %</b>.',
   },
   {
+    revision: {"id": "redoxStoichiometry.pyqs.02", "missClues": ["electron-balance", null, "electron-balance", "electron-balance"]},
     q: '<b>[Paper Q61]</b> An element A in a compound ABD has oxidation number −n. It is oxidised by Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> in acid medium. 1.68 × 10<sup>−3</sup> mol of K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> were used for 3.36 × 10<sup>−3</sup> mol of ABD. The new oxidation number of A is:',
     options: ['3', '3 − n', 'n − 3', '+n'],
     answer: 1,
@@ -96,24 +105,28 @@ export const pyqs = [
     explain: 'MnO₄⁻ → Mn²⁺: n = 5, so equiv = 1×5 = 5. In MO₃⁻ the M is +5, so its n-factor = (5 − x). Equiv of Mˣ⁺ = 1.67 × (5 − x) = 5. Since 1.67 ≈ 5/3, (5 − x) = 3 ⇒ <b>x = 2</b>.',
   },
   {
+    revision: {"id": "ferrous-oxalate-permanganate", "missClues": [null, null, "electron-balance", "electron-balance"]},
     q: '<b>[Paper Q63]</b> The number of moles of KMnO<sub>4</sub> required to oxidise one mole of FeC<sub>2</sub>O<sub>4</sub> in acidic medium is:',
     options: ['0.6', '1.67', '0.2', '0.4'],
     answer: 0,
     explain: 'FeC₂O₄ n = 3 (Fe²⁺→Fe³⁺ gives 1, C₂O₄²⁻→2CO₂ gives 2). Equiv = 1×3 = 3. KMnO₄ n = 5 ⇒ moles = 3/5 = <b>0.6</b>.',
   },
   {
+    revision: {"id": "redoxStoichiometry.pyqs.05", "missClues": ["electron-balance", null, "electron-balance", "electron-balance"]},
     q: '<b>[Paper Q64]</b> In a reaction, 4 moles of electrons are transferred to one mole of HNO<sub>3</sub>. The possible product obtained on reduction is:',
     options: ['0.5 mol N<sub>2</sub>', '0.5 mol N<sub>2</sub>O', '1 mol NO<sub>2</sub>', '1 mol NH<sub>3</sub>'],
     answer: 1,
     explain: 'N in HNO₃ is +5. Gaining 4 e⁻ ⇒ +5 − 4 = +1, which is the N in N₂O. One mole of N atoms makes ½ mole of N₂O ⇒ <b>0.5 mol N₂O</b>.',
   },
   {
+    revision: {"id": "redoxStoichiometry.pyqs.06", "missClues": ["electron-balance", null, "electron-balance", "electron-balance"]},
     q: '<b>[Paper Q55]</b> In the reaction Al + Fe<sub>3</sub>O<sub>4</sub> → Al<sub>2</sub>O<sub>3</sub> + Fe, the total number of electrons transferred (for the balanced equation) is:',
     options: ['16', '24', '8', '12'],
     answer: 1,
     explain: 'Balanced: 8Al + 3Fe₃O₄ → 4Al₂O₃ + 9Fe. Each Al loses 3 e⁻; 8 Al × 3 = <b>24</b> electrons (the 9 Fe gain 24 in total too).',
   },
   {
+    revision: {"id": "redoxStoichiometry.pyqs.07", "missClues": ["electron-balance", "electron-balance", null, "electron-balance"]},
     q: '<b>[Paper Q58]</b> When KMnO<sub>4</sub> acts as an oxidising agent and ultimately forms MnO<sub>4</sub><sup>2−</sup>, MnO<sub>2</sub>, Mn<sub>2</sub>O<sub>3</sub> and Mn<sup>2+</sup>, the number of electrons transferred in each case respectively is:',
     options: ['4, 3, 1, 5', '1, 5, 3, 7', '1, 3, 4, 5', '3, 5, 7, 1'],
     answer: 2,

@@ -1,6 +1,8 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { CheckCircle2, XCircle, RotateCcw } from 'lucide-react'
 import { motion } from 'framer-motion'
+import { recordChemistryChoice } from '../utils/chemistryRevision.js'
 
 export default function MCQList({ questions, title = 'Quick Check MCQs', accent = 'brand' }) {
   const [answers, setAnswers] = useState({}) // idx -> choice
@@ -8,6 +10,7 @@ export default function MCQList({ questions, title = 'Quick Check MCQs', accent 
 
   const pick = (qi, ci) => {
     if (revealed[qi]) return
+    recordChemistryChoice(questions[qi], ci)
     setAnswers(a => ({ ...a, [qi]: ci }))
     setRevealed(r => ({ ...r, [qi]: true }))
   }
@@ -77,6 +80,11 @@ export default function MCQList({ questions, title = 'Quick Check MCQs', accent 
               >
                 <span className="font-bold text-slate-900">Explanation: </span>
                 <span dangerouslySetInnerHTML={{ __html: q.explain }} />
+                {q.revision?.missClues[picked] && (
+                  <Link to="/?practice=clues" className="mt-2 block font-semibold text-brand-700 underline">
+                    Open clue revision
+                  </Link>
+                )}
               </motion.div>
             )}
           </motion.div>

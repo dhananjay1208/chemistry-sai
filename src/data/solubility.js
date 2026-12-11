@@ -2,42 +2,49 @@
 
 export const mcqs = [
   {
+    revision: {"id": "solubility.mcqs.01", "missClues": ["ksp-count", null, "ksp-count", "ksp-count"]},
     q: 'Solubility product K<sub>sp</sub> of AB type salt (1:1) of solubility s mol/L is:',
     options: ['s', 's²', '2s', '4s³'],
     answer: 1,
     explain: 'AB ⇌ A<sup>+</sup> + B<sup>–</sup>. [A][B] = s·s = s².'
   },
   {
+    revision: {"id": "solubility.mcqs.02", "missClues": ["ksp-count", "ksp-count", null, "ksp-count"]},
     q: 'For AB<sub>2</sub> type salt (e.g., CaF<sub>2</sub>) of solubility s, K<sub>sp</sub> equals:',
     options: ['s²', '2s³', '4s³', 's³'],
     answer: 2,
     explain: 'CaF<sub>2</sub> ⇌ Ca<sup>2+</sup> + 2F<sup>–</sup>. [Ca<sup>2+</sup>] = s, [F<sup>–</sup>] = 2s. K<sub>sp</sub> = s(2s)² = 4s³.'
   },
   {
+    revision: {"id": "solubility.mcqs.03", "missClues": ["ksp-count", null, "ksp-count", "ksp-count"]},
     q: 'For A<sub>2</sub>B<sub>3</sub> type salt of solubility s, K<sub>sp</sub> is:',
     options: ['s<sup>5</sup>', '108 s<sup>5</sup>', '6s<sup>5</sup>', '4s<sup>5</sup>'],
     answer: 1,
     explain: 'A<sub>2</sub>B<sub>3</sub> ⇌ 2A<sup>3+</sup> + 3B<sup>2–</sup>. K<sub>sp</sub> = (2s)² (3s)³ = 4·27·s<sup>5</sup> = 108 s<sup>5</sup>.'
   },
   {
+    revision: {"id": "solubility.mcqs.04", "missClues": [null, "ksp-count", null, null]},
     q: 'Ksp of AgCl is 1.6 × 10<sup>–10</sup>. Its molar solubility in water is:',
     options: ['1.26 × 10<sup>–5</sup> M', '1.26 × 10<sup>–10</sup> M', '1.6 × 10<sup>–5</sup> M', '4 × 10<sup>–10</sup> M'],
     answer: 0,
     explain: 's = √K<sub>sp</sub> = √(1.6 × 10<sup>–10</sup>) = 1.26 × 10<sup>–5</sup> M.'
   },
   {
+    revision: {"id": "solubility.mcqs.05", "missClues": [null, "precipitation", "precipitation", "precipitation"]},
     q: 'If ionic product Q < K<sub>sp</sub>, the solution is:',
     options: ['Unsaturated (no precipitate)', 'Saturated', 'Supersaturated', 'At equilibrium'],
     answer: 0,
     explain: 'Q < K<sub>sp</sub>: more salt can dissolve → unsaturated.'
   },
   {
+    revision: {"id": "solubility.mcqs.06", "missClues": ["precipitation", null, "precipitation", null]},
     q: 'If Q > K<sub>sp</sub>:',
     options: ['Solution is unsaturated', 'Precipitation occurs', 'Nothing happens', 'Temperature must rise'],
     answer: 1,
     explain: 'Q > K<sub>sp</sub> → supersaturated → precipitation occurs until Q returns to K<sub>sp</sub>.'
   },
   {
+    revision: {"id": "solubility.mcqs.07", "missClues": ["common-ion", null, null, null]},
     q: 'Solubility product K<sub>sp</sub> varies with:',
     options: ['Concentration only', 'Temperature only', 'Volume only', 'Stirring rate'],
     answer: 1,
@@ -61,6 +68,7 @@ export const mcqs = [
     explain: 'K<sub>sp</sub> = 4s³ → s³ = K<sub>sp</sub>/4 = 1.78 × 10<sup>–9</sup> → s ≈ 1.21 × 10<sup>–3</sup> M.'
   },
   {
+    revision: {"id": "solubility.mcqs.10", "missClues": [null, "common-ion", null, null]},
     q: 'Solubility decreases with the addition of a common ion because:',
     options: [
       'Temperature falls',
@@ -72,18 +80,21 @@ export const mcqs = [
     explain: 'K<sub>sp</sub> stays the same (T fixed). [common ion] rises → other ion concentration must fall → solubility ↓.'
   },
   {
+    revision: {"id": "solubility.mcqs.11", "missClues": ["common-ion", null, "common-ion", null]},
     q: 'pH and solubility: solubility of Mg(OH)<sub>2</sub> is:',
     options: ['Higher in basic solution', 'Higher in acidic solution', 'Unaffected by pH', 'Only in neutral solution'],
     answer: 1,
     explain: 'H<sup>+</sup> consumes OH<sup>–</sup> → equilibrium shifts right → solubility increases in acid.'
   },
   {
+    revision: {"id": "solubility.mcqs.12", "missClues": [null, "precipitation", null, "precipitation"]},
     q: 'If [Ca<sup>2+</sup>] = 10<sup>–3</sup> M and [F<sup>–</sup>] = 10<sup>–3</sup> M, does CaF<sub>2</sub> precipitate? (K<sub>sp</sub> = 3.4 × 10<sup>–11</sup>)',
     options: ['Yes', 'No', 'Only at high T', 'Not enough info'],
     answer: 0,
     explain: 'Q = [Ca<sup>2+</sup>][F<sup>–</sup>]² = 10<sup>–3</sup> × (10<sup>–3</sup>)² = 10<sup>–9</sup>. Q (10<sup>–9</sup>) > K<sub>sp</sub> (3.4 × 10<sup>–11</sup>) → precipitation.'
   },
   {
+    revision: {"id": "solubility.mcqs.13", "missClues": ["common-ion", null, "common-ion", "common-ion"]},
     q: 'When NaCl is added to a saturated AgCl solution, [Ag<sup>+</sup>]:',
     options: ['Increases', 'Decreases', 'Unchanged', 'Becomes zero'],
     answer: 1,
@@ -96,6 +107,7 @@ export const mcqs = [
     explain: 'Most salt dissolution is endothermic → K<sub>sp</sub> ↑ with T. (A few exceptions: Ce<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> is exothermic.)'
   },
   {
+    revision: {"id": "solubility.mcqs.15", "missClues": [null, null, "ksp-count", "ksp-count"]},
     q: 'For Ag<sub>2</sub>CrO<sub>4</sub> (K<sub>sp</sub> = 1.1 × 10<sup>–12</sup>), molar solubility is:',
     options: ['6.5 × 10<sup>–5</sup> M', '1.05 × 10<sup>–6</sup> M', '1.05 × 10<sup>–4</sup> M', '3.3 × 10<sup>–6</sup> M'],
     answer: 0,
@@ -105,18 +117,21 @@ export const mcqs = [
 
 export const pyqs = [
   {
+    revision: {"id": "solubility.pyqs.01", "missClues": [null, "ksp-count", null, null]},
     q: '<b>[NEET 2023]</b> The solubility product of BaSO<sub>4</sub> at 298 K is 1.08 × 10<sup>–10</sup>. The solubility of BaSO<sub>4</sub> in pure water is:',
     options: ['1.04 × 10<sup>–5</sup> M', '1.04 × 10<sup>–10</sup> M', '1.08 × 10<sup>–5</sup> M', '1.08 × 10<sup>–10</sup> M'],
     answer: 0,
     explain: 's = √K<sub>sp</sub> = √(1.08 × 10<sup>–10</sup>) ≈ 1.04 × 10<sup>–5</sup> M.'
   },
   {
+    revision: {"id": "solubility.pyqs.02", "missClues": [null, "ksp-count", null, null]},
     q: '<b>[NEET 2021]</b> The solubility of CaF<sub>2</sub> in a solution of 0.1 M Ca(NO<sub>3</sub>)<sub>2</sub> is (K<sub>sp</sub> of CaF<sub>2</sub> = 3.2 × 10<sup>–11</sup>):',
     options: ['8.94 × 10<sup>–6</sup> M', '3.2 × 10<sup>–10</sup> M', '4 × 10<sup>–5</sup> M', '2 × 10<sup>–5</sup> M'],
     answer: 0,
     explain: '[Ca<sup>2+</sup>] ≈ 0.1 M. K<sub>sp</sub> = 0.1 × (2s)² = 0.4 s² → s² = 8 × 10<sup>–11</sup> → s ≈ 8.94 × 10<sup>–6</sup> M.'
   },
   {
+    revision: {"id": "solubility.pyqs.03", "missClues": ["ksp-count", null, "ksp-count", "ksp-count"]},
     q: '<b>[NEET 2020]</b> The solubility of Ag<sub>2</sub>CrO<sub>4</sub> is 2 × 10<sup>–4</sup> mol/L. Its solubility product is:',
     options: ['4 × 10<sup>–8</sup>', '3.2 × 10<sup>–11</sup>', '8 × 10<sup>–12</sup>', '1.6 × 10<sup>–11</sup>'],
     answer: 1,
@@ -129,6 +144,7 @@ export const pyqs = [
     explain: 'pH 9 → pOH 5 → [OH<sup>–</sup>] = 10<sup>–5</sup>. [Ca<sup>2+</sup>] = 10<sup>–5</sup>/2 = 0.5 × 10<sup>–5</sup>. K<sub>sp</sub> = 0.5 × 10<sup>–5</sup> × (10<sup>–5</sup>)² = 0.5 × 10<sup>–15</sup>.'
   },
   {
+    revision: {"id": "solubility.pyqs.05", "missClues": [null, "ksp-count", "ksp-count", "ksp-count"]},
     q: '<b>[NEET 2017]</b> The solubility product of a salt having general formula MX<sub>2</sub> in water is 4 × 10<sup>–12</sup>. The solubility of the salt in mol/L is:',
     options: ['1 × 10<sup>–4</sup>', '2 × 10<sup>–6</sup>', '4 × 10<sup>–10</sup>', '1.6 × 10<sup>–4</sup>'],
     answer: 0,
@@ -146,6 +162,7 @@ export const pyqs = [
     explain: 's(MY) = √(6.2 × 10<sup>–13</sup>) ≈ 7.87 × 10<sup>–7</sup>. s(NY<sub>3</sub>) = (K<sub>sp</sub>/27)<sup>1/4</sup> = (10<sup>–12</sup>)<sup>1/4</sup> ≈ 10<sup>–3</sup>. NY<sub>3</sub> is much more soluble → MY is less soluble.'
   },
   {
+    revision: {"id": "solubility.pyqs.07", "missClues": [null, "precipitation", null, "precipitation"]},
     q: '<b>[NEET 2016]</b> Equal volumes of two solutions — one 3 × 10<sup>–4</sup> M AgNO<sub>3</sub> and the other 1 × 10<sup>–4</sup> M NaCl — are mixed. Will AgCl (K<sub>sp</sub> = 1.8 × 10<sup>–10</sup>) precipitate?',
     options: ['Yes', 'No', 'Only on cooling', 'Cannot be determined'],
     answer: 0,

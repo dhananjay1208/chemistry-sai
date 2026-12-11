@@ -2,6 +2,7 @@
 
 export const mcqs = [
   {
+    revision: {"id": "commonIonEffect.mcqs.01", "missClues": ["common-ion", null, null, null]},
     q: 'The common ion effect states that:',
     options: [
       'Addition of a common ion increases ionization of a weak electrolyte',
@@ -13,12 +14,14 @@ export const mcqs = [
     explain: 'By Le Chatelier, adding a common ion shifts the ionization equilibrium backward → α decreases.'
   },
   {
+    revision: {"id": "commonIonEffect.mcqs.02", "missClues": ["common-ion", null, "common-ion", null]},
     q: 'Adding NH<sub>4</sub>Cl to NH<sub>4</sub>OH solution:',
     options: ['Increases [OH<sup>–</sup>]', 'Decreases [OH<sup>–</sup>]', 'Has no effect', 'Precipitates NH<sub>3</sub>'],
     answer: 1,
     explain: 'NH<sub>4</sub><sup>+</sup> is the common ion → shifts NH<sub>4</sub>OH ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>–</sup> to the left → [OH<sup>–</sup>] drops.'
   },
   {
+    revision: {"id": "commonIonEffect.mcqs.03", "missClues": [null, "common-ion", null, null]},
     q: 'In the qualitative analysis of Group-II cations, H<sub>2</sub>S is passed in the presence of dilute HCl. The role of HCl is to:',
     options: [
       'Oxidize sulphides',
@@ -30,18 +33,21 @@ export const mcqs = [
     explain: 'HCl provides H<sup>+</sup> (common ion) → suppresses H<sub>2</sub>S ionization → low [S<sup>2–</sup>] → only most insoluble sulphides (Group II) precipitate.'
   },
   {
+    revision: {"id": "commonIonEffect.mcqs.04", "missClues": [null, "common-ion", "common-ion", null]},
     q: 'Addition of CH<sub>3</sub>COONa to CH<sub>3</sub>COOH:',
     options: ['Increases pH', 'Decreases pH', 'No change in pH', 'Makes solution strongly basic'],
     answer: 0,
     explain: 'Acetate is the common ion → suppresses acetic acid ionization → [H<sup>+</sup>] drops → pH increases.'
   },
   {
+    revision: {"id": "commonIonEffect.mcqs.05", "missClues": ["common-ion", null, "common-ion", null]},
     q: 'Solubility of AgCl in 0.1 M NaCl (compared to in pure water):',
     options: ['Increases', 'Decreases', 'Unchanged', 'First increases then decreases'],
     answer: 1,
     explain: 'Cl<sup>–</sup> is the common ion → shifts AgCl(s) ⇌ Ag<sup>+</sup> + Cl<sup>–</sup> to the left → solubility ↓.'
   },
   {
+    revision: {"id": "commonIonEffect.mcqs.06", "missClues": ["common-ion", null, null, null]},
     q: 'Group III hydroxides (Al(OH)<sub>3</sub>, Fe(OH)<sub>3</sub>) are precipitated using NH<sub>4</sub>OH in the presence of NH<sub>4</sub>Cl. NH<sub>4</sub>Cl is used to:',
     options: [
       'Increase [OH<sup>–</sup>] sharply',
@@ -59,12 +65,14 @@ export const mcqs = [
     explain: 'NH<sub>4</sub><sup>+</sup> is the common ion between a weak base and its salt — classic example.'
   },
   {
+    revision: {"id": "commonIonEffect.mcqs.08", "missClues": ["common-ion", "common-ion", null, "common-ion"]},
     q: 'The solubility of PbCl<sub>2</sub> (K<sub>sp</sub> = 1.6 × 10<sup>–5</sup>) in water is s mol/L. In 0.1 M NaCl, solubility becomes:',
     options: ['s', '> s', '< s', '0'],
     answer: 2,
     explain: 'Cl<sup>–</sup> common ion reduces PbCl<sub>2</sub> solubility below its value in water.'
   },
   {
+    revision: {"id": "commonIonEffect.mcqs.09", "missClues": ["common-ion", null, "common-ion", null]},
     q: 'On adding NaCl to a saturated solution of AgCl:',
     options: ['AgCl dissolves further', 'AgCl precipitates out', 'No change', 'NaCl reacts with AgCl'],
     answer: 1,
@@ -77,6 +85,7 @@ export const mcqs = [
     explain: 'Addition of common ion disturbs the equilibrium → system shifts to counteract the change (Le Chatelier).'
   },
   {
+    revision: {"id": "commonIonEffect.mcqs.11", "missClues": ["common-ion", null, "common-ion", null]},
     q: 'Addition of HCl to a saturated solution of benzoic acid (C<sub>6</sub>H<sub>5</sub>COOH) would:',
     options: ['Increase solubility', 'Decrease solubility', 'Leave solubility unchanged', 'Convert it to benzaldehyde'],
     answer: 1,
@@ -94,12 +103,14 @@ export const mcqs = [
     explain: 'NH<sub>4</sub>Cl suppresses [OH<sup>–</sup>] so that only low K<sub>sp</sub> Group-III hydroxides precipitate, leaving Mg(OH)<sub>2</sub> etc in solution for Group IV/V.'
   },
   {
+    revision: {"id": "commonIonEffect.mcqs.13", "missClues": ["common-ion", null, "common-ion", null]},
     q: 'If α is degree of dissociation of a weak acid HA, adding NaA to the solution will:',
     options: ['Increase α', 'Decrease α', 'Not change α', 'Increase then decrease α'],
     answer: 1,
     explain: 'Common A<sup>–</sup> ion shifts HA ⇌ H<sup>+</sup> + A<sup>–</sup> left → α decreases.'
   },
   {
+    revision: {"id": "commonIonEffect.mcqs.14", "missClues": ["common-ion", null, "common-ion", null]},
     q: 'Ksp of BaSO<sub>4</sub> = 10<sup>–10</sup>. Its solubility in 0.01 M Na<sub>2</sub>SO<sub>4</sub> is:',
     options: ['10<sup>–5</sup> M', '10<sup>–8</sup> M', '10<sup>–10</sup> M', '10<sup>–12</sup> M'],
     answer: 1,
@@ -115,12 +126,14 @@ export const mcqs = [
 
 export const pyqs = [
   {
+    revision: {"id": "commonIonEffect.pyqs.01", "missClues": [null, "common-ion", null, null]},
     q: '<b>[NEET 2022]</b> When NH<sub>4</sub>Cl is added to NH<sub>4</sub>OH solution, the dissociation of ammonium hydroxide is reduced. It is due to:',
     options: ['Common ion effect', 'Hydrolysis', 'Oxidation', 'Reduction'],
     answer: 0,
     explain: 'NH<sub>4</sub><sup>+</sup> from NH<sub>4</sub>Cl is the common ion with NH<sub>4</sub>OH → shifts equilibrium backward (Le Chatelier).'
   },
   {
+    revision: {"id": "commonIonEffect.pyqs.02", "missClues": ["common-ion", null, null, null]},
     q: '<b>[NEET 2021]</b> Dilute HCl is added before passing H<sub>2</sub>S in Group II cation analysis to:',
     options: [
       'Increase ionization of H<sub>2</sub>S',
@@ -132,18 +145,21 @@ export const pyqs = [
     explain: 'Common H<sup>+</sup> suppresses H<sub>2</sub>S ionization → low [S<sup>2–</sup>] → only Group II (lowest K<sub>sp</sub>) sulphides precipitate.'
   },
   {
+    revision: {"id": "commonIonEffect.pyqs.03", "missClues": [null, "common-ion", "common-ion", null]},
     q: '<b>[NEET 2019]</b> The solubility of AgCl (K<sub>sp</sub> = 1.6 × 10<sup>–10</sup>) in 0.1 M NaCl is:',
     options: ['1.6 × 10<sup>–9</sup> M', '1.6 × 10<sup>–10</sup> M', '1.26 × 10<sup>–5</sup> M', '1.6 × 10<sup>–11</sup> M'],
     answer: 0,
     explain: 's = K<sub>sp</sub>/[Cl<sup>–</sup>] = 1.6 × 10<sup>–10</sup>/0.1 = 1.6 × 10<sup>–9</sup> M. (Common ion reduces s.)'
   },
   {
+    revision: {"id": "commonIonEffect.pyqs.04", "missClues": [null, null, "buffer-ratio", "buffer-ratio"]},
     q: '<b>[AIPMT 2015]</b> The ionization of an organic acid (pK<sub>a</sub> = 4.74) in presence of 0.01 M of its sodium salt and 0.01 M acid gives pH:',
     options: ['4.74', '5', '3.74', '7'],
     answer: 0,
     explain: 'Common ion effect → buffer. pH = pK<sub>a</sub> + log(1) = 4.74. Classic use of common-ion-created buffer.'
   },
   {
+    revision: {"id": "commonIonEffect.pyqs.05", "missClues": ["common-ion", null, null, null]},
     q: '<b>[NEET 2018]</b> The solubility of a sparingly soluble salt is suppressed by:',
     options: ['Dilution with water', 'Increasing temperature', 'Addition of a common ion', 'Addition of a non-common ion'],
     answer: 2,
@@ -156,12 +172,14 @@ export const pyqs = [
     explain: '[Mg<sup>2+</sup>][OH<sup>–</sup>]² = K<sub>sp</sub>. [OH<sup>–</sup>]² = 10<sup>–11</sup>/0.01 = 10<sup>–9</sup> → [OH<sup>–</sup>] = 10<sup>–4.5</sup> → pOH = 4.5 → pH ≈ 9.5. Precipitation starts just above pH 9.'
   },
   {
+    revision: {"id": "ammonia-buffer-equal", "missClues": [null, "buffer-ratio", null, null]},
     q: '<b>[NEET 2014]</b> pH of 0.1 M ammonia in 0.1 M NH<sub>4</sub>Cl (K<sub>b</sub> = 1.8 × 10<sup>–5</sup>) is:',
     options: ['9.26', '4.74', '5.26', '11'],
     answer: 0,
     explain: 'Basic buffer. pOH = pK<sub>b</sub> + log(salt/base) = 4.74 + log(1) = 4.74 → pH = 9.26.'
   },
   {
+    revision: {"id": "commonIonEffect.pyqs.08", "missClues": [null, null, null, "ksp-count"]},
     q: '<b>[AIPMT 2013]</b> Solubility of BaSO<sub>4</sub> in pure water is 2.42 × 10<sup>–3</sup> g/L (M = 233). Its K<sub>sp</sub> is:',
     options: ['1.08 × 10<sup>–10</sup>', '1.08 × 10<sup>–14</sup>', '1.04 × 10<sup>–10</sup>', '1.02 × 10<sup>–7</sup>'],
     answer: 0,

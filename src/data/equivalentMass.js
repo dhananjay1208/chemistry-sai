@@ -1,5 +1,6 @@
 export const mcqs = [
   {
+    revision: {"id": "equivalentMass.mcqs.01", "missClues": ["electron-balance", null, null, null]},
     q: 'Equivalent mass of an element = Atomic mass / n-factor. For Al (atomic mass 27), equivalent mass is:',
     options: ['27', '13.5', '9', '3'],
     answer: 2,
@@ -18,12 +19,14 @@ export const mcqs = [
     explain: 'Acidity of Na₂CO₃ = 2 ⇒ 106/2 = 53.'
   },
   {
+    revision: {"id": "equivalentMass.mcqs.04", "missClues": ["electron-balance", null, null, "electron-balance"]},
     q: 'Equivalent mass of KMnO<sub>4</sub> in acidic medium (molar mass 158):',
     options: ['158', '79', '31.6', '52.67'],
     answer: 2,
     explain: 'n-factor (acidic) = 5. Eq. mass = 158/5 = 31.6.'
   },
   {
+    revision: {"id": "equivalentMass.mcqs.05", "missClues": ["electron-balance", null, "electron-balance", null]},
     q: 'Equivalent mass of K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> in acidic medium (molar mass 294):',
     options: ['294', '147', '98', '49'],
     answer: 3,
@@ -60,6 +63,7 @@ export const mcqs = [
     explain: 'N₁V₁ = N₂V₂ ⇒ 0.1×20 = 0.2×V ⇒ V = 10 mL.'
   },
   {
+    revision: {"id": "equivalentMass.mcqs.11", "missClues": ["electron-balance", "electron-balance", null, null]},
     q: 'n-factor of FeC<sub>2</sub>O<sub>4</sub> (ferrous oxalate) when oxidized by acidified KMnO<sub>4</sub>:',
     options: ['1', '2', '3', '5'],
     answer: 2,
@@ -72,12 +76,14 @@ export const mcqs = [
     explain: 'Normality = Molarity × valency factor (n-factor).'
   },
   {
+    revision: {"id": "equivalentMass.mcqs.13", "missClues": [null, "electron-balance", null, "electron-balance"]},
     q: '<b>[Paper]</b> In FeS<sub>2</sub> + KMnO<sub>4</sub> + H<sup>+</sup> → Fe<sup>3+</sup> + SO<sub>2</sub> + Mn<sup>2+</sup> + H<sub>2</sub>O, the equivalent mass of FeS<sub>2</sub> equals:',
     options: ['molar mass', 'molar mass / 10', 'molar mass / 11', 'molar mass / 13'],
     answer: 2,
     explain: 'In FeS₂, Fe = +2 and each S = −1. Fe²⁺→Fe³⁺ gives 1 e⁻; each S(−1)→S(+4 in SO₂) gives 5 e⁻ ×2 = 10. n = 1 + 10 = 11 ⇒ eq mass = M/11.'
   },
   {
+    revision: {"id": "equivalentMass.mcqs.14", "missClues": ["electron-balance", "electron-balance", null, "electron-balance"]},
     q: '<b>[Paper]</b> For As<sub>2</sub>S<sub>3</sub> + H<sup>+</sup> + NO<sub>3</sub><sup>−</sup> → NO + H<sub>2</sub>O + AsO<sub>4</sub><sup>3−</sup> + SO<sub>4</sub><sup>2−</sup>, the equivalent weight of As<sub>2</sub>S<sub>3</sub> in terms of molar mass M is:',
     options: ['M/2', 'M/4', 'M/28', 'M/24'],
     answer: 2,
@@ -90,18 +96,21 @@ export const mcqs = [
     explain: 'Disproportionation: of 6 Cl atoms, 5 go 0→−1 (gain 5 e⁻) and 1 goes 0→+5 (lose 5 e⁻). Total electrons = 5. Eq mass = total mass / electrons = (3×71)/5 = 42.6.'
   },
   {
+    revision: {"id": "equivalentMass.mcqs.16", "missClues": ["electron-balance", null, null, null]},
     q: '<b>[Paper]</b> When N<sub>2</sub> is converted into NH<sub>3</sub>, the equivalent weight of nitrogen is:',
     options: ['1.67', '2.67', '3.67', '4.67'],
     answer: 3,
     explain: 'N: 0 → −3, so n = 3. Eq wt = atomic mass / n = 14/3 = 4.67.'
   },
   {
+    revision: {"id": "equivalentMass.mcqs.17", "missClues": [null, "electron-balance", "electron-balance", "electron-balance"]},
     q: '<b>[Paper]</b> From 2 KBrO<sub>3</sub> + 12 H<sup>+</sup> + 10 e<sup>−</sup> → Br<sub>2</sub> + 6 H<sub>2</sub>O + 2 K<sup>+</sup>, the equivalent weight of KBrO<sub>3</sub> (molar mass M) is:',
     options: ['M/5', 'M/2', 'M/6', 'M/4'],
     answer: 0,
     explain: '10 electrons are shared by 2 KBrO₃ ⇒ 5 e⁻ per KBrO₃ (Br +5 → 0). So n = 5 and eq wt = M/5.'
   },
   {
+    revision: {"id": "equivalentMass.mcqs.18", "missClues": ["electron-balance", null, "electron-balance", "electron-balance"]},
     q: '<b>[Paper]</b> Equivalent mass of IO<sub>4</sub><sup>−</sup> when it is converted to I<sub>2</sub> in acidic medium (molar mass M) is:',
     options: ['M/6', 'M/7', 'M/5', 'M/4'],
     answer: 1,
@@ -123,30 +132,35 @@ export const mcqs = [
 
 export const pyqs = [
   {
+    revision: {"id": "ferrous-oxalate-permanganate", "missClues": [null, "electron-balance", null, null]},
     q: '<b>[NEET 2017]</b> The number of moles of KMnO<sub>4</sub> that will be needed to react completely with one mole of ferrous oxalate in acidic solution is:',
     options: ['3/5', '2/5', '4/5', '1'],
     answer: 0,
     explain: 'FeC₂O₄: n = 3. KMnO₄: n = 5. Moles KMnO₄ = 3/5 per 1 mole FeC₂O₄.'
   },
   {
+    revision: {"id": "equivalentMass.pyqs.02", "missClues": [null, null, "electron-balance", "electron-balance"]},
     q: '<b>[AIPMT 2013]</b> The equivalent weight of MnSO<sub>4</sub> is half its molecular weight when it is converted to:',
     options: ['Mn₂O₃', 'MnO₂', 'MnO₄⁻', 'MnO₄²⁻'],
     answer: 1,
     explain: 'Mn in MnSO₄ is +2. Eq wt = M/n where n = ΔO.N. For eq wt = M/2, n = 2 ⇒ Mn goes +2 → +4, which is MnO₂.'
   },
   {
+    revision: {"id": "equivalentMass.pyqs.03", "missClues": ["electron-balance", null, null, null]},
     q: '<b>[NEET 2015]</b> 20 mL of 0.1 M KMnO₄ completely reacts with V mL of 0.1 M FeSO₄ in acidic medium. V is:',
     options: ['20', '100', '50', '200'],
     answer: 1,
     explain: 'n₁M₁V₁ = n₂M₂V₂ ⇒ 5×0.1×20 = 1×0.1×V ⇒ V = 100 mL.'
   },
   {
+    revision: {"id": "equivalentMass.pyqs.04", "missClues": ["electron-balance", null, null, null]},
     q: '<b>[NEET 2016]</b> Number of moles of electrons required to reduce 0.2 mol of Cr₂O₇²⁻ to Cr³⁺ is:',
     options: ['0.6', '0.4', '1.2', '1'],
     answer: 2,
     explain: 'Each Cr₂O₇²⁻ needs 6 e⁻. 0.2 × 6 = 1.2 moles of electrons.'
   },
   {
+    revision: {"id": "equivalentMass.pyqs.05", "missClues": ["electron-balance", null, null, null]},
     q: '<b>[NEET 2021]</b> How many grams of KMnO₄ are required to prepare 100 mL of 0.1 N solution in acidic medium? (M = 158)',
     options: ['1.58 g', '3.16 g', '0.316 g', '0.158 g'],
     answer: 2,
